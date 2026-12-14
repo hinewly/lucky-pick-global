@@ -1,23 +1,23 @@
-const CACHE_VERSION = 'v66';
+const CACHE_VERSION = 'v67';
 const CACHE_NAME = 'lucky-pick-global-' + CACHE_VERSION;
 const PRECACHE_URLS = [
-  './?v=66',
-  'index.html?v=66',
-  'manifest.json?v=66',
-  'css/styles.css?v=66',
-  'js/engine.js?v=66',
-  'js/app.js?v=66',
-  'icons/icon.svg?v=66',
-  'data/powerball.js?v=66',
-  'data/megamillions.js?v=66',
-  'data/euromillions.js?v=66',
-  'data/uklotto.js?v=66',
+  './?v=67',
+  'index.html?v=67',
+  'manifest.json?v=67',
+  'css/styles.css?v=67',
+  'js/engine.js?v=67',
+  'js/app.js?v=67',
+  'icons/icon.svg?v=67',
+  'data/powerball.js?v=67',
+  'data/megamillions.js?v=67',
+  'data/euromillions.js?v=67',
+  'data/uklotto.js?v=67',
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then(cache => cache.addAll(PRECACHE_URLS.map(u => u.replace('?v=66', ''))))
+      .then(cache => cache.addAll(PRECACHE_URLS.map(u => u.replace('?v=67', ''))))
       .then(() => self.skipWaiting())
   );
 });
